@@ -1,0 +1,37 @@
+{
+  "name": "layerixgis",
+  "version": "1.0.0",
+  "description": "LayerixGIS - full-stack WebGIS (React + Vite + Leaflet + Express + MongoDB) for the Shaheed Minar, University of Chittagong",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch --env-file-if-exists=.env server/src/server.js",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node --env-file-if-exists=.env server/src/server.js",
+    "seed": "node --env-file-if-exists=.env server/scripts/seed.js",
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "node --test \"server/tests/*.test.js\"",
+    "test:client": "npm run test --prefix client",
+    "install:all": "npm install && npm install --prefix client"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0"
+  }
+}
