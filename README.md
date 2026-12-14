@@ -181,8 +181,8 @@ Third-party basemaps (OpenStreetMap, Esri, OpenTopoMap) are used under their usa
 
 This project was developed by the three of us as a **group project for the GIS course** in the **Department of Computer Science and Engineering, University of Chittagong**:
 
-- **Debashish Chakraborty**
 - **Sumaiya Tabassum**
+- **Debashish Chakraborty**
 - **Sabrina Ibnath**
 
 ## Contributing
@@ -195,7 +195,7 @@ Do not commit `.env` or any real credentials. Set a strong `JWT_SECRET` and admi
 
 ## License
 
-[MIT](LICENSE) © 2026 Debashish Chakraborty, Sumaiya Tabassum, Sabrina Ibnath
+[MIT](LICENSE) © 2026 Sumaiya Tabassum, Debashish Chakraborty, Sabrina Ibnath
 
 ---
 
